@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep the marketing frontend portable for later integration with the existing NestJS backend; do not introduce backend dependencies. Why: the user already operates a separate backend.
